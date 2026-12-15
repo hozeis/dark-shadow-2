@@ -1,0 +1,49 @@
+<!doctype html>
+<!-- The Fighter Lab: change the numbers of a fighter and try them at once. With `npm run dev` Save changes the project; on the website it only saves in your own browser. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fighter Lab</title>
+    <link rel="icon" type="image/png" href="icons/icon-192.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/lab-D2OEwzTg.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/HudScene-Cycs0rGM.js">
+    <link rel="stylesheet" crossorigin href="./assets/lab-MYfRNjB0.css">
+  </head>
+  <body>
+    <header>
+      <h1>Fighter Lab</h1>
+      <nav id="fighters"></nav>
+      <span id="status" role="status"></span>
+      <button id="official" hidden title="Put back the numbers the real game uses">Game numbers</button>
+      <button id="copy" title="Copy all the numbers, to send them to someone">Copy numbers</button>
+      <button id="revert">Revert</button>
+      <button id="save" class="main">Save</button>
+    </header>
+    <main id="form"></main>
+    <section id="test">
+      <div id="bar">
+        <label>Dummy <select id="opponent"></select></label>
+        <label>does <select id="dummy">
+          <option value="stand">stand still</option>
+          <option value="block">always block</option>
+          <option value="after">try to block after the first hit</option>
+          <option value="jump">jump</option>
+          <option value="cpu">fight back (computer)</option>
+        </select></label>
+        <label><input type="checkbox" id="meter" checked /> full meter</label>
+        <label><input type="checkbox" id="boxes" /> hit boxes</label>
+        <button id="reset">Reset positions</button>
+        <span id="last"></span>
+        <span class="keys">A D move · W jump · S block · F punch · G kick · R special · H ultimate</span>
+      </div>
+      <div id="game"></div>
+    </section>
+    <footer>
+      <span id="where" hidden>Your changes are saved in this browser only. They don't change the real game.</span>
+      <span>Sounds: Helton Yan (<a href="http://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) · Pixel art: Pixel Moon Studio, Mucho Pixels</span>
+      <a href="./">Play the game</a>
+    </footer>
+  </body>
+</html>
